@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "System metrics",
+    "description": "Shows live CPU, memory, and storage usage in one line between the sidebar logo and New session. The Host samples CPU since the previous read, uses available memory on Linux, and reports the filesystem holding the DSH profile or home directory. Values refresh once per second while the sidebar is expanded."
+  }
+}

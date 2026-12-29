@@ -1,0 +1,62 @@
+{
+  "name": "dsh-system-metrics",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Live CPU, memory, and storage usage in one line under the DeepSeek Harness sidebar logo.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsh-pluggin-free/system-metrics.git"
+  },
+  "homepage": "https://github.com/dsh-pluggin-free/system-metrics",
+  "bugs": {
+    "url": "https://github.com/dsh-pluggin-free/system-metrics/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "system-metrics",
+    "cpu",
+    "memory",
+    "storage",
+    "sidebar"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/*.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

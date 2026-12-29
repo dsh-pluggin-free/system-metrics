@@ -1,0 +1,3 @@
+- insert:
+    - id: system-metrics
+      name: dsh-system-metrics
